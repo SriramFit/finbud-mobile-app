@@ -1,4 +1,4 @@
-﻿package com.finbud.app
+package com.finbud.myapp
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
@@ -25,7 +25,7 @@ class FinBudWidgetProvider : AppWidgetProvider() {
     }
 
     companion object {
-        const val ACTION_ADD_EXPENSE = "com.finbud.app.ADD_EXPENSE"
+        const val ACTION_ADD_EXPENSE = "com.finbud.myapp.ADD_EXPENSE"
 
         fun updateAppWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences("FlutterSharedPreferences", Context.MODE_PRIVATE)

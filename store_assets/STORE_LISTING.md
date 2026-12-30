@@ -1,6 +1,6 @@
 # FinBud — Store Listing Copy (Samsung Galaxy Store & Uptodown)
 
-**Package ID:** `com.finbud.app`  
+**Package ID:** `com.finbud.myapp`  
 **Version:** `1.0.0` (versionCode `1`)  
 **Price:** Free (no ads)  
 **Category:** Finance  

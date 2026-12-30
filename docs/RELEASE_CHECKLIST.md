@@ -1,7 +1,7 @@
 ﻿# FinBud Release Checklist (Uptodown / Samsung Galaxy Store)
 
 ## 1) Final app identity (before first upload)
-- [ ] Application ID is final: `com.finbud.app` (`android/app/build.gradle.kts`).
+- [ ] Application ID is final: `com.finbud.myapp` (`android/app/build.gradle.kts`).
 - [ ] App name/version are correct (`pubspec.yaml`, `android/app/src/main/AndroidManifest.xml` label).
 - [ ] Update `version:` in `pubspec.yaml` for each release (e.g. `1.0.0+2`).
 

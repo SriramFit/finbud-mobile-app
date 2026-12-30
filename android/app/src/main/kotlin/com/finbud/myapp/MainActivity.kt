@@ -1,4 +1,4 @@
-﻿package com.finbud.app
+package com.finbud.myapp
 
 import android.content.Intent
 import android.os.Bundle
