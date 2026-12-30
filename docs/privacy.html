@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinBud Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f2f7f4;
+      --surface: #ffffff;
+      --ink: #12211c;
+      --muted: #52665f;
+      --primary: #0e7a63;
+      --line: #d6e2dc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      color: var(--primary);
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 8px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FinBud Privacy Policy</h1>
+    <div class="updated">Last updated: December 29, 2026</div>
+
+    <p>
+      FinBud is a household and personal finance tracker built for couples, families, and roommates
+      to manage shared income, expenses, credit cards, bills, budgets, and savings goals.
+      This policy explains what data FinBud handles, how it is stored, and your choices.
+    </p>
+
+    <h2>Publisher Information</h2>
+    <ul>
+      <li><strong>App name:</strong> FinBud (<code>com.finbud.app</code>)</li>
+      <li><strong>Developer / Publisher:</strong> Atlantic Web &amp; App (Sriram Krishnamoorthy)</li>
+      <li><strong>Contact email:</strong> finbudnoreplay@outlook.com</li>
+    </ul>
+
+    <h2>Data You Provide</h2>
+    <ul>
+      <li><strong>Account data (optional):</strong> email address and password when creating a cloud-synced account via Supabase Auth.</li>
+      <li><strong>Household finance data:</strong> ledger entries, categories, members, bills/reminders, budgets, recurring rules, savings goals, and notes you enter.</li>
+      <li><strong>Profile data (optional):</strong> display name, phone number, and profile photo.</li>
+      <li><strong>Attachments (optional):</strong> receipt photos attached to ledger entries.</li>
+      <li><strong>App preferences:</strong> currency (CAD/USD/INR), theme, notification settings, and app-lock preference.</li>
+    </ul>
+
+    <h2>How Data Is Stored</h2>
+    <ul>
+      <li><strong>On-device storage:</strong> core finance data is stored locally in an SQLite database and preferences on your device.</li>
+      <li><strong>Optional cloud sync (Supabase):</strong> when you sign in to a shared household, data syncs to the app's Supabase backend protected by Row Level Security (RLS), so only authorized members of your household can access your ledger, receipt photos, and profile photos.</li>
+    </ul>
+
+    <h2>Permissions &amp; Device Features</h2>
+    <ul>
+      <li><strong>Notifications:</strong> used for bill reminders, budget alerts, and optional weekly spending summaries.</li>
+      <li><strong>Biometric / device credential (App Lock):</strong> handled entirely by the Android operating system; FinBud never receives or stores your fingerprint or face data.</li>
+      <li><strong>Camera / Photos / Files:</strong> requested only when you choose to attach a receipt photo, pick a profile photo, or import/export CSV and JSON backup files.</li>
+      <li><strong>Internet:</strong> used for sign-in, household sync, password reset links, and optional update checks.</li>
+    </ul>
+
+    <h2>How Data Is Used &amp; Shared</h2>
+    <p>
+      FinBud uses your data solely to provide its ledger, budgeting, syncing, notification, and reporting features.
+      FinBud does <strong>not</strong> sell personal data and does <strong>not</strong> include advertising SDKs.
+      Data is processed only by Supabase (for optional authentication, database sync, and file storage)
+      and standard Android OS services (notifications, biometric prompt, file pickers, share sheets).
+    </p>
+
+    <h2>Data Retention &amp; Deletion</h2>
+    <ul>
+      <li><strong>Local data:</strong> delete anytime inside <em>Settings â†’ Data â†’ Erase everything</em>, by clearing app storage, or by uninstalling FinBud.</li>
+      <li><strong>Cloud data:</strong> remains in your household until removed. To request full account or cloud-data deletion, contact <strong>finbudnoreplay@outlook.com</strong>.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>
+      FinBud is not directed to children under 13 (or the minimum age required in your region).
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Updates will be reflected by the "Last updated" date above.
+    </p>
+  </main>
+</body>
+</html>
+

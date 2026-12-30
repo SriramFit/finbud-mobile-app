@@ -1,0 +1,55 @@
+name: finbud
+description: "FinBud - a household ledger for couples, families, and roommates to track spending, budgets, and balances."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.1
+  sqflite_common_ffi: ^2.3.4
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  intl: ^0.20.2
+  sqlite3_flutter_libs: ^0.6.0+eol
+  supabase_flutter: ^2.18.3
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+  app_links: ^6.3.0
+  share_plus: ^10.0.0
+  flutter_local_notifications: ^23.0.3
+  timezone: ^0.11.2
+  package_info_plus: ^9.0.1
+  pdf: ^3.14.0
+  flutter_secure_storage: ^10.3.4
+  local_auth: ^3.0.4
+  sentry_flutter: ^10.10.0
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon.png"
+  android: true
+  adaptive_icon_background: "#0E7A63"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  adaptive_icon_foreground_inset: 10
+  ios: true
+  remove_alpha_ios: true
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 256
